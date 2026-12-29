@@ -1,0 +1,17 @@
+name: npm audit auto-fix table
+
+on:
+  workflow_dispatch:
+
+jobs:
+  scan:
+    uses: tehw0lf/workflows/.github/workflows/security-scan-source.yml@main
+    permissions:
+      contents: write
+      pull-requests: write
+      security-events: write
+      issues: write
+    with:
+      tool: npm
+      root_dir: audit-fixture
+      open_failure_issue: false

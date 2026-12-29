@@ -1,0 +1,26 @@
+name: two images with docker_pre
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build:
+    uses: tehw0lf/workflows/.github/workflows/build-test-publish.yml@main
+    permissions:
+      id-token: write
+      attestations: write
+      actions: write
+      contents: write
+      packages: write
+      security-events: write
+      issues: write
+      pull-requests: write
+    with:
+      tool: npm
+      build_branch: "run build"
+      build_main: "run build"
+      artifact_path: "dist"
+      docker_pre: "echo prepared > prepared.txt"
+      docker_meta: '[{"name":"wf-sandbox-a","file":"Dockerfile"},{"name":"wf-sandbox-b","file":"Dockerfile"}]'

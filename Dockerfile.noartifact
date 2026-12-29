@@ -1,0 +1,3 @@
+FROM scratch
+COPY missing/ /app/
+USER 65534
