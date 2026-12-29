@@ -14,5 +14,5 @@ jobs:
       issues: write
     with:
       tool: npm
-      root_dir: audit-fixture
+      audit_fix_base_branch: audit-base
       open_failure_issue: false

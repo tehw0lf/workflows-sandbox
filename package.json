@@ -1,6 +1,6 @@
 {
-  "name": "workflows-sandbox",
-  "version": "0.1.0",
+  "name": "audit-fixture",
+  "version": "1.0.0",
   "private": true,
-  "scripts": { "build": "node build.js" }
+  "dependencies": { "mkdirp": "0.5.5", "minimist": "1.2.8" }
 }
